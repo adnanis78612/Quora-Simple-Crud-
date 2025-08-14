@@ -18,7 +18,7 @@ let posts=[
     },
     {
          id:uuidv4(),
-        name:"Adnan",
+        name:"Physics wallah",
         Content:" I Love coding and to play cricket"
     },
     {
